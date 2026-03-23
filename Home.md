@@ -1,0 +1,1 @@
+<img width="1363" height="712" alt="Captura de tela 2026-03-23 092100" src="https://github.com/user-attachments/assets/8234155e-c569-4736-a810-d801ca17ef0a" />Welcome to the Pedra-Papel-e-Tesoura wiki!
